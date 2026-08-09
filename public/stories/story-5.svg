@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-label="Palm leaves framing a bright pastel courtyard">
+  <defs>
+    <linearGradient id="sky5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff7db"/>
+      <stop offset="45%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f9a8d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky5)"/>
+  <rect x="150" y="400" width="780" height="1120" rx="48" fill="#fffdf8"/>
+  <rect x="250" y="860" width="580" height="500" rx="34" fill="#f0fdf4"/>
+  <rect x="330" y="560" width="420" height="220" rx="18" fill="#fde68a"/>
+  <path d="M140 280c70 70 86 140 74 244-88-22-142-68-180-138 22-32 58-74 106-106z" fill="#15803d"/>
+  <path d="M920 250c-80 66-104 136-100 250 96-18 162-58 214-132-18-38-56-82-114-118z" fill="#166534"/>
+  <path d="M176 1350c58 24 98 80 106 160-88-6-154-32-204-90 18-26 48-52 98-70z" fill="#15803d"/>
+  <path d="M916 1360c-62 24-98 80-106 156 88-6 150-30 204-88-16-30-48-54-98-68z" fill="#166534"/>
+  <text x="92" y="180" font-family="Georgia, serif" font-size="72" fill="#5b3448">Courtyard pause</text>
+</svg>

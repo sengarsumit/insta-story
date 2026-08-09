@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar illustration for Noor">
+  <defs>
+    <linearGradient id="noor-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd6e0"/>
+      <stop offset="100%" stop-color="#ff7aa2"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#noor-bg)"/>
+  <circle cx="60" cy="48" r="21" fill="#fff4eb"/>
+  <path d="M30 102c7-18 19-28 30-28 10 0 22 10 30 28" fill="#7c2d12"/>
+  <path d="M37 46c5-16 16-24 29-24 14 0 21 11 21 24 0 10-5 17-10 21H45c-6-5-10-11-8-21z" fill="#4b1d28"/>
+</svg>

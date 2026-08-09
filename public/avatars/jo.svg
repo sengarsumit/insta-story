@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar illustration for Jo">
+  <defs>
+    <linearGradient id="jo-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c7f9cc"/>
+      <stop offset="100%" stop-color="#57cc99"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#jo-bg)"/>
+  <circle cx="60" cy="47" r="21" fill="#fff4eb"/>
+  <path d="M31 101c7-18 18-28 29-28 10 0 22 10 29 28" fill="#334155"/>
+  <path d="M38 45c0-13 11-23 23-23 14 0 23 10 23 23 0 8-3 14-9 20H45c-5-4-7-12-7-20z" fill="#20504f"/>
+</svg>

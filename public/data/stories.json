@@ -1,0 +1,44 @@
+[
+  {
+    "id": "story-1",
+    "username": "alex",
+    "imageUrl": "/stories/story-1.svg",
+    "avatarUrl": "/avatars/alex.svg",
+    "alt": "Sunlit pool beside a modern terrace."
+  },
+  {
+    "id": "story-2",
+    "username": "sarah",
+    "imageUrl": "/stories/story-2.svg",
+    "avatarUrl": "/avatars/sarah.svg",
+    "alt": "Warm desert sunset with silhouettes of hills."
+  },
+  {
+    "id": "story-3",
+    "username": "mika",
+    "imageUrl": "/stories/story-3.svg",
+    "avatarUrl": "/avatars/mika.svg",
+    "alt": "Coastal boardwalk under a crisp blue sky."
+  },
+  {
+    "id": "story-4",
+    "username": "jo",
+    "imageUrl": "/stories/story-4.svg",
+    "avatarUrl": "/avatars/jo.svg",
+    "alt": "City rooftop picnic with string lights at dusk."
+  },
+  {
+    "id": "story-5",
+    "username": "noor",
+    "imageUrl": "/stories/story-5.svg",
+    "avatarUrl": "/avatars/noor.svg",
+    "alt": "Palm leaves framing a bright pastel courtyard."
+  },
+  {
+    "id": "story-6",
+    "username": "eli",
+    "imageUrl": "/stories/story-6.svg",
+    "avatarUrl": "/avatars/eli.svg",
+    "alt": "Mountain lake reflecting a soft sunrise."
+  }
+]

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-label="Mountain lake reflecting a soft sunrise">
+  <defs>
+    <linearGradient id="sky6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="48%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky6)"/>
+  <circle cx="600" cy="420" r="140" fill="#fff8db" opacity="0.9"/>
+  <path d="M0 980c160-130 250-200 360-190 96 8 170 78 240 78 82 0 144-92 250-104 104-12 176 38 230 96v960H0z" fill="#475569"/>
+  <path d="M0 1110c190 90 358 120 560 120 212 0 360-34 520-126v816H0z" fill="#38bdf8" opacity="0.62"/>
+  <path d="M0 1420c190 56 366 84 556 84 196 0 370-28 524-82v498H0z" fill="#0f766e" opacity="0.68"/>
+  <path d="M140 610l130-230 138 230" fill="none" stroke="#e2e8f0" stroke-width="28" stroke-linejoin="round"/>
+  <path d="M450 700l170-300 184 300" fill="none" stroke="#f8fafc" stroke-width="28" stroke-linejoin="round"/>
+  <path d="M760 700l110-180 130 180" fill="none" stroke="#e2e8f0" stroke-width="24" stroke-linejoin="round"/>
+  <text x="92" y="180" font-family="Georgia, serif" font-size="72" fill="#243b53">Lake before sunrise</text>
+</svg>

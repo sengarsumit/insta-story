@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-label="City rooftop picnic with string lights at dusk">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffedd5"/>
+      <stop offset="45%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky4)"/>
+  <path d="M0 1020h1080v900H0z" fill="#221b3f"/>
+  <rect x="0" y="1240" width="1080" height="680" fill="#18122b"/>
+  <rect x="110" y="760" width="120" height="260" fill="#473b68"/>
+  <rect x="250" y="650" width="150" height="370" fill="#3f3562"/>
+  <rect x="440" y="720" width="90" height="300" fill="#584a79"/>
+  <rect x="580" y="590" width="140" height="430" fill="#433660"/>
+  <rect x="770" y="690" width="160" height="330" fill="#4a3a68"/>
+  <path d="M140 520c110 90 220 100 370 0s280-98 430 8" fill="none" stroke="#ffe8a3" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="210" cy="577" r="16" fill="#fff5c1"/>
+  <circle cx="360" cy="590" r="16" fill="#fff5c1"/>
+  <circle cx="520" cy="560" r="16" fill="#fff5c1"/>
+  <circle cx="690" cy="542" r="16" fill="#fff5c1"/>
+  <circle cx="850" cy="575" r="16" fill="#fff5c1"/>
+  <rect x="170" y="1420" width="740" height="220" rx="30" fill="#ffedd5" opacity="0.92"/>
+  <text x="92" y="180" font-family="Georgia, serif" font-size="72" fill="#fff7f1">Rooflights tonight</text>
+</svg>

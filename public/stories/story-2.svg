@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-label="Warm desert sunset with silhouettes of hills">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe39a"/>
+      <stop offset="45%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky2)"/>
+  <circle cx="800" cy="420" r="170" fill="#fff3c9" opacity="0.8"/>
+  <path d="M0 1150c120-80 250-120 420-90 130 24 230 96 290 132 110 66 230 82 370 38v690H0z" fill="#7c2d12"/>
+  <path d="M0 1320c180-120 350-120 500-30 120 72 250 104 580 6v624H0z" fill="#431407"/>
+  <path d="M220 980l80-180 86 180" fill="none" stroke="#2f140d" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M640 980l62-150 68 150" fill="none" stroke="#2f140d" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="92" y="180" font-family="Georgia, serif" font-size="72" fill="#fff7eb">Sunset checkpoint</text>
+</svg>

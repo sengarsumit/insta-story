@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar illustration for Eli">
+  <defs>
+    <linearGradient id="eli-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d9c2ff"/>
+      <stop offset="100%" stop-color="#8f87f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#eli-bg)"/>
+  <circle cx="60" cy="47" r="21" fill="#fff4eb"/>
+  <path d="M31 101c8-18 20-27 29-27 10 0 21 9 29 27" fill="#2f4858"/>
+  <path d="M39 45c2-15 15-23 28-23 15 0 22 9 22 25 0 9-4 15-10 20H43c-4-5-6-13-4-22z" fill="#3f3253"/>
+</svg>
